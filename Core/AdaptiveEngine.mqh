@@ -1,0 +1,20 @@
+#ifndef __ASA_ADAPTIVE_ENGINE_MQH__
+#define __ASA_ADAPTIVE_ENGINE_MQH__
+
+enum ENUM_ADAPTIVE_MODE
+  {
+   ADAPTIVE_AUTO=0,
+   ADAPTIVE_MANUAL_AGGRESSIVE,
+   ADAPTIVE_MANUAL_BALANCED,
+   ADAPTIVE_MANUAL_CONSERVATIVE
+  };
+
+class CAdaptiveEngine
+  {
+public:
+   ENUM_ADAPTIVE_MODE Mode;
+
+   CAdaptiveEngine() : Mode(ADAPTIVE_AUTO) {}
+  };
+
+#endif // __ASA_ADAPTIVE_ENGINE_MQH__
